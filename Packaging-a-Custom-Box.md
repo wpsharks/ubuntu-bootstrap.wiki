@@ -2,6 +2,8 @@ The reasons for creating a base Box vary, but the greatest advantage is speed! T
 
 ## Start w/ a Fresh Copy of the WUB
 
+_**IMPORTANT:** The folder (i.e., host name) that you choose here will become the root domain for all of your custom VMs. I suggest using `my.vm` from this example, but you can change it. So long as it ends with `.vm` please._
+
 ```bash
 $ cd ~/vms;
 $ git clone git@github.com:websharks/ubuntu-bootstrap.git my.vm;
@@ -78,8 +80,8 @@ $ rm -rf my.vm;
 These instructions use an [already-prepared `Vagrantfile` template](https://github.com/websharks/ubuntu-bootstrap/blob/dev/.box.Vagrantfile) (provided by the WUB) that is designed specifically for this purpose; i.e., to be used when spinning up a new VM based on a custom Box.
 
 ```bash
-$ mkdir ~/vms/my-custom.vm;
-$ cd ~/vms/my-custom.vm;
+$ mkdir ~/vms/nginx.my.vm;
+$ cd ~/vms/nginx.my.vm;
 $ curl https://raw.githubusercontent.com/websharks/ubuntu-bootstrap/dev/.box.Vagrantfile -Lo Vagrantfile;
 ```
 
@@ -107,7 +109,7 @@ _**Tip:** At this point, it would be a good idea to start a new personal GitHub 
 _**For example, if you have [`hub`](https://github.com/github/hub)...**_
 
 ```bash
-$ cd ~/vms/my-custom.vm;
+$ cd ~/vms/nginx.my.vm;
 $ git init
 $ git add --all
 $ git commit -m 'Initialzing VM repo.'
@@ -118,7 +120,7 @@ $ git create [YOU]/[DESCRIPTIVE SLUG]
 ### Vagrant Up
 
 ```bash
-$ cd ~/vms/my-custom.vm;
+$ cd ~/vms/nginx.my.vm;
 $ vagrant up # This should take just a few seconds.
 ```
 
@@ -137,11 +139,11 @@ $ wp core config --dbhost="${CFG_MYSQL_DB_HOST}" --dbname="${CFG_MYSQL_DB_NAME}"
   --dbcharset="${CFG_MYSQL_DB_CHARSET}" --dbcollate="${CFG_MYSQL_DB_COLLATE}" \
   --dbuser="${CFG_MYSQL_DB_USERNAME}" --dbpass="${CFG_MYSQL_DB_PASSWORD}";
 
-$ wp core install --url=https://my-custom.vm --title=WordPress \
-  --admin_user=admin --admin_password=admin --admin_email=me@my-custom.vm;
+$ wp core install --url=https://nginx.my.vm --title=WordPress \
+  --admin_user=admin --admin_password=admin --admin_email=admin@nginx.my.vm;
 ```
 
-_**Tip:** There are other ways to install and configure WordPress; e.g., Puppet, or simply include it in your GitHub repo and mount it on the VM using your `Vagrantfile`. The web accessible directory on the VM is `/app/src`. So that's where WordPress should go._
+_**Tip:** There are other ways to install and configure WordPress; e.g., Puppet, or simply include it in your GitHub repo and mount it on the VM using your `Vagrantfile`. The web-accessible directory on the VM is `/app/src`. So that's where WordPress should go._
 
 _For example, in your custom `Vagrantfile`..._
 
@@ -149,9 +151,11 @@ _For example, in your custom `Vagrantfile`..._
 config.vm.synced_folder './wordpress', '/app/src', mount_options: ['defaults', 'uid=www-data', 'gid=www-data', 'umask=002'];
 ```
 
+_Where `./wordpress` is a directory in your GitHub repo._
+
 ### Access Your Custom VM
 
-https://my-custom.vm
+https://nginx.my.vm
 
 ## What's Next? :octocat: 
 

@@ -106,6 +106,17 @@ config.vm.box = '[YOU]/[DESCRIPTIVE SLUG]';
 
 _**Tip:** At this point, it would be a good idea to start a new personal GitHub repository with your `Vagrantfile` being the only file for now, that's fine. Just save it somewhere so you can use it again later as a faster starting point. Or you can share your repo with others._
 
+_**For example, if you have [`hub`](https://github.com/github/hub)...**_
+
+```bash
+$ cd ~/vms/my-custom.vm;
+$ git init
+$ git add --all
+$ git commit -m 'Initialzing VM repo.'
+$ git create [YOU]/[DESCRIPTIVE SLUG]
+# e.g., git create jaswsinc/ubuntu-xenial64-wub-nginx
+```
+
 ### Vagrant Up
 
 ```bash

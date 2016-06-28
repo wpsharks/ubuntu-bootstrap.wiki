@@ -77,7 +77,7 @@ $ rm -rf my.vm;
 
 ### Create Custom VM Directory & `Vagrantfile`
 
-These instructions use an [prepared `Vagrantfile` template](https://github.com/websharks/ubuntu-bootstrap/blob/dev/.box.Vagrantfile) (provided by the WUB) that is designed specifically for this purpose; i.e., to be used when spinning up a new VM based on a custom Box.
+These instructions use a [already-prepared `Vagrantfile` template](https://github.com/websharks/ubuntu-bootstrap/blob/dev/.box.Vagrantfile) (provided by the WUB) that is designed specifically for this purpose; i.e., to be used when spinning up a new VM based on a custom Box.
 
 ```bash
 $ mkdir ~/vms/my-custom.vm;

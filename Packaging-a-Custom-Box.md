@@ -145,7 +145,7 @@ $ wp core install --url=https://my-custom.vm --title=WordPress \
 
 _**Tip:** Another way to install and configure WordPress (ahead of time) is to simply include it in your GitHub repo and mount it on the VM using your `Vagrantfile`. The web accessible directory on the VM is `/app/src`. So that's where WordPress should go. For example, in your custom `Vagrantfile`..._
 
-```bash
+```ruby
 config.vm.synced_folder './wordpress', '/app/src', mount_options: ['defaults', 'uid=www-data', 'gid=www-data', 'umask=002'];
 ```
 

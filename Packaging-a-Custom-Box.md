@@ -151,7 +151,7 @@ _For example, in your custom `Vagrantfile`..._
 config.vm.synced_folder './wordpress', '/app/src', mount_options: ['defaults', 'uid=www-data', 'gid=www-data', 'umask=002'];
 ```
 
-### Access Your New VM
+### Access Your Custom VM
 
 https://my-custom.vm
 

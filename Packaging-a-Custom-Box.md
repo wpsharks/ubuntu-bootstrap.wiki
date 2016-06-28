@@ -157,4 +157,4 @@ https://my-custom.vm
 
 - Learn more about your [`Vagrantfile`](https://www.vagrantup.com/docs/vagrantfile/).
 
-- If you'd like to share your `.box` file with others, create an account at Hashicorp and upload the `~/vms/my-boxes/my.box` file, then 'release' it, giving others a fast track to the same fun you've had. See: https://www.hashicorp.com/
+- If you'd like to share your `.box` file with others, create an account at Hashicorp and upload the `~/vms/my-boxes/my.box` file, then 'release' it, giving others a fast track to the same fun you've had. See: https://www.hashicorp.com/ e.g., https://atlas.hashicorp.com/websharks

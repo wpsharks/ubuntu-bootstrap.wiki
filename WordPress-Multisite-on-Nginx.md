@@ -12,6 +12,7 @@ $ vagrant ssh;
 ```
 
 ```bash
+# Requires WUB v160628.31873 (or higher).
 $ sudo ln --symbolic /bootstrap/src/nginx/conf.d/server/wp-ms.conf /etc/nginx/conf.d/server/wp-ms.conf;
 $ sudo service nginx restart;
 ```

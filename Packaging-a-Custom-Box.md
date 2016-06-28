@@ -73,7 +73,7 @@ $ cd ~/vms;
 $ rm -rf my.vm;
 ```
 
-## Using Your Pre-Compiled Custom Box 😄 
+## Using Your Pre-Compiled Custom Box 🍰 
 
 ### Create Custom VM Directory & `Vagrantfile`
 

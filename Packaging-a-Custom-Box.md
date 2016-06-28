@@ -131,7 +131,14 @@ _This assumes that you didn't install WordPress in the base Box already. By defa
 ```bash
 $ vagrant ssh;
 $ cd /app/src;
+
 $ wp core download;
+
+# All of these variables already exist in any WUB installation.
+$ wp core config --dbhost="${CFG_MYSQL_DB_HOST}" --dbname="${CFG_MYSQL_DB_NAME}" \
+  --dbcharset="${CFG_MYSQL_DB_CHARSET}" --dbcollate="${CFG_MYSQL_DB_COLLATE}" \
+  --dbuser="${CFG_MYSQL_DB_USERNAME}" --dbpass="${CFG_MYSQL_DB_PASSWORD}";
+
 $ wp core install --url=https://my-custom.vm --title=WordPress \
   --admin_user=admin --admin_password=admin --admin_email=me@my-custom.vm;
 ```

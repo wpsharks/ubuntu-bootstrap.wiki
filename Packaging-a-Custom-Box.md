@@ -79,6 +79,8 @@ $ rm -rf my.vm;
 
 These instructions use an [already-prepared `Vagrantfile` template](https://github.com/websharks/ubuntu-bootstrap/blob/dev/.box.Vagrantfile) (provided by the WUB) that is designed specifically for this purpose; i.e., to be used when spinning up a new VM based on a custom Box.
 
+_**IMPORTANT:** The folder (i.e., host name) that you choose here, must end with the root domain that you built your base Box with. If you used `my.vm`, then any VM you create that is based on that Box needs to be either the root host name itself: `my.vm`, or a sub-domain of your root: `something.my.vm`. In this example I built the box with Nginx, so I'll call it `nginx.my.vm`._
+
 ```bash
 $ mkdir ~/vms/nginx.my.vm;
 $ cd ~/vms/nginx.my.vm;

@@ -69,7 +69,7 @@ $ vagrant box add [YOU]/[DESCRIPTIVE SLUG] ~/vms/my-boxes/my.box;
 $ cd ~/vms/my.vm
 $ vagrant destroy --force;
 
-$ cd ../;
+$ cd ~/vms;
 $ rm -rf my.vm;
 ```
 

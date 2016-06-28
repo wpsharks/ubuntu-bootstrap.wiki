@@ -1,5 +1,3 @@
-## Overview
-
 The reasons for creating a base Box vary, but the greatest advantage is speed! The WUB installer is extremely flexible, but it's also extremely slow, given the fact that it's an installer, and not simply a VM that is already precompiled for you. By creating a custom base Box, you will reduce the time it takes to spin-up a new VM by about 97%!
 
 ## Start w/ a Fresh Copy of the WUB

@@ -126,6 +126,8 @@ $ vagrant up # This should take just a few seconds.
 
 ### Install WordPress (Latest)
 
+_This assumes that you didn't install WordPress in the base Box already. By default, WordPress is not installed when you build a base Box in 'Packaging Mode', and that's suggested. When you install WordPress, you want the latest version of WordPress anyway. A base Box can't do that for you. But WP-CLI can :-)_
+
 ```bash
 $ vagrant ssh;
 $ cd /app/src;

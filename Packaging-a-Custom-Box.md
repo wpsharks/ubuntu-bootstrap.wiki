@@ -144,8 +144,9 @@ $ wp core config --dbhost="${CFG_MYSQL_DB_HOST}" --dbname="${CFG_MYSQL_DB_NAME}"
 $ wp core install --url=https://nginx.my.vm --title=WordPress \
   --admin_user=admin --admin_password=admin --admin_email=admin@nginx.my.vm;
 
-$ find /app/src -type d -exec chmod 2775 {} \;
-$ find /app/src -type f -exec chmod 664 {} \;
+$ sudo chown --recursive www-data /app/src;
+$ sudo find /app/src -type d -exec chmod 2775 {} \;
+$ sudo find /app/src -type f -exec chmod 664 {} \;
 ```
 
 _**Tip:** There are other ways to install and configure WordPress; e.g., Puppet, or simply include it in your GitHub repo and mount it on the VM using your `Vagrantfile`. The web-accessible directory on the VM is `/app/src`. So that's where WordPress should go._
